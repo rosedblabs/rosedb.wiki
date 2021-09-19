@@ -24,12 +24,26 @@ func main() {
 
 ### String
 
+#### Set
+
 ```go
-err = db.Set("test-key", "rosedb")
+// key and value can be any type(interface{}).
+err := db.Set("test-key", "rosedb")
 if err != nil {
    panic(err)
 }
 ```
+
+#### SetNx
+
+```go
+// ok means whether the value is set.
+ok, err := db.SetNx("set-nx", 1)
+```
+
+#### get
+
+
 
 ### List
 
