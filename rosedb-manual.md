@@ -151,9 +151,11 @@ ttl := db.TTL("key")
 
 ### List
 
+#### LPush
 
-
-
+```go
+res, err := db.LPush([]byte("key"), []byte("val-1"), []byte("val-2"), []byte("val-3"))
+```
 
 ### Hash
 
