@@ -2,3 +2,4 @@
 * [[RoseDB Wiki | RoseDB Wiki]]
 * [[RoseDB Overview | RoseDB Overview]]
 * [[Basic Operations | Basic Operations]]
+* [[learn | Learn Tutorial]]
