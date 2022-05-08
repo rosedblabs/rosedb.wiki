@@ -1,7 +1,3 @@
-# Getting Started
-
-## Learning Tutorial
-
 `rosedb` is based on bitcask, so `bitcask` storage model is the basic knowledge(it is simple to understand). 
 
 Articles introducing to `Bitcask`：
@@ -21,6 +17,6 @@ https://github.com/roseduan/minidb
 You can understand rosedb by following steps:
 
 * How `Set` and `Get` work?
-* How `merge` operation work?
+* How `doRunGC`(called merge in paper) operation work?
 * Memory and disk layout.
 
