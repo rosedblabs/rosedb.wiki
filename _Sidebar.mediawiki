@@ -1,5 +1,10 @@
 '''Contents'''
 * [[RoseDB Overview | RoseDB Overview]]
 * [[Basic Operations | Basic Operations]]
+** [[String | String]]
+** [[List | List]]
+** [[Hash | Hash]]
+** [[Set | Set]]
+** [[ZSet | ZSet]]
 * [[Commands | Commands]]
 * [[learn | Learn Tutorial]]
