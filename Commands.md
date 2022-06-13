@@ -21,15 +21,23 @@
 ## List
 
 * LPush
+* LPushX
 * RPush
+* RPushX
 * LPop
 * RPop
+* LMove
 * LLen
+* LIndex
+* LSet
+* LRange
 
 ## Hash
 
 * HSet
+* HSetNX
 * HGet
+* HMGet
 * HDel
 * HExists
 * HLen
@@ -37,6 +45,8 @@
 * HVals
 * HGetAll
 * HStrLen
+* HScan
+* HIncrBy
 
 ## Set
 
@@ -56,4 +66,3 @@
 * ZRem
 * ZCard
 * ZRange
-
